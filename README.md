@@ -24,3 +24,8 @@ Licenciado en Ciencias de la Computación (Universidad de La Habana, 2026).
 ## Herramientas
 
 Python · pandas · scikit-learn · Jupyter · Docker · APIs REST · Git · Claude / IA generativa
+
+## Contacto
+
+📩 **josedeltoro.aidev@gmail.com**: cuéntame qué tarea te quita tiempo y te respondo con una propuesta en 24 h.
+*Tell me what task is eating your time and I'll reply with a proposal within 24h.*
