@@ -16,10 +16,10 @@ Licenciado en Ciencias de la Computación (Universidad de La Habana, 2026).
 
 | Proyecto | Qué demuestra |
 |---|---|
-| [Thesis-Training](https://github.com/LuciferEvil01/Thesis-Training) | Modelo de *machine learning* que predice qué estudiantes están en riesgo de suspender (ROC-AUC de hasta 0,92), con validación rigurosa |
-| [Thesis-Software](https://github.com/LuciferEvil01/Thesis-Software) | El modelo anterior puesto en producción: se conecta a Moodle, calcula el riesgo y avisa al profesor de forma automática |
-| [Netflix-Movie-Analysis](https://github.com/LuciferEvil01/Netflix-Movie-Analysis) | Análisis de datos, pruebas de hipótesis y regresión sobre el catálogo de Netflix |
-| [Hex-AI](https://github.com/LuciferEvil01/Hex-AI) | Agente de IA que juega Hex usando búsqueda y heurísticas |
+| [Thesis-Training](https://github.com/JoseAgustindelToro/Thesis-Training) | Modelo de *machine learning* que predice qué estudiantes están en riesgo de suspender (ROC-AUC de hasta 0,92), con validación rigurosa |
+| [Thesis-Software](https://github.com/JoseAgustindelToro/Thesis-Software) | El modelo anterior puesto en producción: se conecta a Moodle, calcula el riesgo y avisa al profesor de forma automática |
+| [Netflix-Movie-Analysis](https://github.com/JoseAgustindelToro/Netflix-Movie-Analysis) | Análisis de datos, pruebas de hipótesis y regresión sobre el catálogo de Netflix |
+| [Hex-AI](https://github.com/JoseAgustindelToro/Hex-AI) | Agente de IA que juega Hex usando búsqueda y heurísticas |
 
 ## Herramientas
 
